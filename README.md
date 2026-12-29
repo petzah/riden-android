@@ -9,7 +9,22 @@ Controls a Riden RD60xx bench power supply over WiFi, through a dongle with the
 - Asks before switching the output on (can be turned off), never before switching it off
 - Android 8.0 or newer. No account, no cloud, no tracking; only free libraries
 
-It isn't on F-Droid yet.
+<p>
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="24%" alt="Control: live values, output button, setpoints, protection">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="24%" alt="Presets M0 to M6 with edit and recall">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="24%" alt="Charts of voltage, current and power">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="24%" alt="Control in dark mode">
+</p>
+
+## Install
+
+Download `riden-psu-<version>.apk` from the [releases](https://github.com/petzah/riden-android/releases) and open it on your phone.
+Android asks once whether your browser may install apps. It isn't on F-Droid yet.
+
+This is a first version. It was tested on an emulated Android 17 phone with a simulated power supply; not yet on other Android versions.
+
+The releases are signed with this certificate (`apksigner verify --print-certs`), SHA-256:
+`fd42348bcb645a757aae7c9176fce15cd151c49959454413ea5f815075aca98d`
 
 ## Use
 
@@ -43,7 +58,7 @@ tools/build.sh assembleDebug   # any Gradle task
 ```
 
 The first run downloads the Android SDK and accepts its [licence](https://developer.android.com/studio/terms) for you.
-With Android Studio or an own SDK, `./gradlew assembleDebug` works as well.
+With Android Studio or an own SDK, `./gradlew assembleDebug` works as well. `tools/sign_release.sh` signs the release APK with the project's key.
 
 ## Tests
 
