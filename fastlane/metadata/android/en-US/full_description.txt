@@ -1,0 +1,17 @@
+Controls a Riden RD60xx bench power supply (RD6006, RD6012, RD6018, RD6024, RD6030 and similar) from your phone, over your own WiFi network.
+
+It needs a WiFi dongle in the power supply with the open-source firmware esp32s3-riden (https://github.com/petzah/esp32s3-riden). The app doesn't work with the WiFi module and firmware that Riden sells.
+
+* Finds the dongles on your network by itself (mDNS), or takes an address
+* Shows voltage, current, power, CV/CC, protection, temperatures, charge and energy live
+* Switches the output, sets voltage, current, OVP and OCP
+* Recalls and edits the presets M1 to M9
+* Charts of the last 10 minutes, hour and day
+* Changes the power supply's own settings
+* Asks before it switches the output on (you can turn that off), never before switching it off
+* Encrypted connection (HTTPS) with dongle firmware 2.7 and newer
+* Light and dark
+
+The app talks only to the dongles you choose. No account, no cloud, no ads, no tracking. The dongle's password is kept encrypted on the phone.
+
+This is a hobby project, not made or endorsed by Riden (Hangzhou Ruideng Technology). It comes without any warranty. Never leave a power supply unattended if a wrong voltage or current could cause damage, and don't rely on a phone to switch it off in an emergency.

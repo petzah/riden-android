@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Riden PSU</string>
+
+    <!-- List of PSUs -->
+    <string name="my_psus">My PSUs</string>
+    <string name="on_network">Found on your network</string>
+    <string name="searching">Searching the network…</string>
+    <string name="search_help">The dongle must be on the same network as this phone. A new dongle needs its WiFi and password set up first, on its own web page.</string>
+    <string name="add_by_address">Add by address</string>
+    <string name="address">Address</string>
+    <string name="address_hint">riden-xxxxxx.local or 192.168.1.50</string>
+    <string name="address_invalid">Not a valid address</string>
+    <string name="connect">Connect</string>
+    <string name="cancel">Cancel</string>
+    <string name="connecting">Connecting to %1$s…</string>
+    <string name="seen">On this network</string>
+    <string name="permission_title">Access to your local network</string>
+    <string name="permission_text">The app needs this permission to find your PSU and talk to it. It connects to nothing else.</string>
+    <string name="permission_denied">Without this permission the app can’t reach your PSU. You can allow it in the app’s settings.</string>
+    <string name="allow">Allow</string>
+    <string name="open_settings">Open settings</string>
+
+    <!-- Login -->
+    <string name="password_for">Password for %1$s</string>
+    <string name="password_help">The password you chose on the dongle’s web page.</string>
+    <string name="password">Password</string>
+    <string name="password_plain">This connection is not encrypted: someone on your network could read the password. Firmware 2.7 and later can encrypt it.</string>
+    <string name="show_password">Show password</string>
+    <string name="wrong_password">Wrong password</string>
+    <string name="log_in">Log in</string>
+
+    <!-- Problems -->
+    <string name="unreachable">No answer from the dongle. Is it switched on, and is this phone on the same network?</string>
+    <string name="not_a_dongle">Something answers there, but it isn’t a Riden dongle with firmware 2.2 or newer.</string>
+    <string name="other_dongle">Another dongle, %1$s, answers at this address now. Waiting for the right one to show up on the network. If it doesn’t, add it again.</string>
+    <string name="setup_mode">The dongle isn’t set up yet. Finish the setup on its web page: WiFi and a password.</string>
+    <string name="refused">The dongle refused: %1$s</string>
+    <string name="login_needed">The dongle’s password has changed.</string>
+    <string name="untrusted">This dongle has a different certificate than the one you added, so the app doesn’t send your password to it. If you did a factory reset, forget this PSU in the menu and add it again. If not, another device may be posing as your dongle.</string>
+    <string name="open_web_page">Open web page</string>
+    <string name="close">Close</string>
+
+    <!-- PSU -->
+    <string name="back">Back</string>
+    <string name="menu">Menu</string>
+    <string name="tab_control">Control</string>
+    <string name="tab_presets">Presets</string>
+    <string name="tab_charts">Charts</string>
+    <string name="tab_settings">Settings</string>
+    <string name="change_password">Enter another password</string>
+    <string name="forget">Remove from this app</string>
+    <string name="forget_text">The app forgets %1$s and its password. Nothing changes on the PSU.</string>
+    <string name="remove">Remove</string>
+    <string name="voltage">Voltage</string>
+    <string name="current">Current</string>
+    <string name="power">Power</string>
+    <string name="output_on">OUTPUT ON</string>
+    <string name="output_off">OUTPUT OFF</string>
+    <string name="output_unknown">OUTPUT –</string>
+    <string name="tap_to_switch_on">Tap to switch on</string>
+    <string name="tap_to_switch_off">Tap to switch off</string>
+    <string name="released_title">The PSU’s keypad is in use</string>
+    <string name="released_text">To control the PSU from here, take over. That locks the keypad.</string>
+    <string name="take_over">Take over</string>
+    <string name="release">Release keypad</string>
+    <string name="psu_missing">The dongle can’t reach the PSU. Is the PSU switched on, with its interface set to TTL?</string>
+    <string name="tripped">%1$s has switched the output off</string>
+    <string name="setpoints">Setpoints</string>
+    <string name="protection">Protection</string>
+    <string name="ovp">Over-voltage (OVP)</string>
+    <string name="ocp">Over-current (OCP)</string>
+    <string name="measurements">Measurements</string>
+    <string name="input_voltage">Input voltage</string>
+    <string name="temperature_internal">Internal temperature</string>
+    <string name="temperature_probe">Probe temperature</string>
+    <string name="battery_voltage">Battery voltage</string>
+    <string name="charge">Charge</string>
+    <string name="energy">Energy</string>
+    <string name="set">Set</string>
+    <string name="range">0 to %1$s</string>
+    <string name="switch_on_title">Switch the output on?</string>
+    <string name="switch_on_text">%1$s, at most %2$s</string>
+    <string name="switch_on">Switch on</string>
+
+    <!-- Presets -->
+    <string name="presets_unknown">The presets are read once the dongle controls the PSU.</string>
+    <string name="preset_manual">Manual setting</string>
+    <string name="preset_active">Active</string>
+    <string name="preset_limits">OVP %1$s · OCP %2$s</string>
+    <string name="recall">Recall</string>
+    <string name="edit">Edit</string>
+    <string name="save">Save</string>
+    <string name="edit_preset">Preset %1$s</string>
+    <string name="recall_title">Recall %1$s?</string>
+    <string name="recall_text">The output is on. It may change to %1$s, at most %2$s at once.</string>
+    <string name="use_present">Use present setpoints</string>
+
+    <!-- Charts -->
+    <string name="range_10min">10 min</string>
+    <string name="range_1h">1 h</string>
+    <string name="range_24h">24 h</string>
+    <string name="chart_empty">No measurements in this time.</string>
+    <string name="chart_off">This dongle keeps no history.</string>
+    <string name="chart_span">%1$s to %2$s</string>
+    <string name="ago">%1$s ago</string>
+    <string name="now">now</string>
+
+    <!-- Settings -->
+    <string name="psu_settings">PSU</string>
+    <string name="settings_unknown">The PSU’s settings are read once the dongle controls it.</string>
+    <string name="buzzer">Buzzer</string>
+    <string name="backlight">Display brightness</string>
+    <string name="boot_logo">Logo at power-up</string>
+    <string name="output_on_power_up">Output on at power-up</string>
+    <string name="output_on_power_up_help">The output comes on by itself when the PSU gets power.</string>
+    <string name="confirm_preset_recall">Confirm preset recall on the keypad</string>
+    <string name="keep_output_on_recall">Keep output on at preset recall</string>
+    <string name="sync_clock">Set the PSU’s clock</string>
+    <string name="app_settings">App</string>
+    <string name="confirm_on">Ask before switching on</string>
+    <string name="confirm_on_help">Also before recalling a preset while the output is on.</string>
+    <string name="about_dongle">Dongle</string>
+    <string name="model">Model</string>
+    <string name="psu_firmware">PSU firmware</string>
+    <string name="dongle_firmware">Dongle firmware</string>
+    <string name="board">Board</string>
+    <string name="wifi_signal">WiFi signal</string>
+    <string name="connection">Connection</string>
+    <string name="connection_encrypted">Encrypted (HTTPS)</string>
+    <string name="connection_plain">Not encrypted (HTTP)</string>
+    <string name="certificate_endorsed">Certificate confirmed by the dongle’s maker.</string>
+    <string name="certificate_remembered">The app remembers this dongle’s certificate and warns you if it changes.</string>
+    <string name="dongle_temperature">Dongle temperature</string>
+    <string name="web_page_help">Updates, password and WiFi are on the dongle’s web page.</string>
+    <string name="app_version">App version</string>
+</resources>

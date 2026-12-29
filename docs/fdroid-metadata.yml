@@ -1,0 +1,27 @@
+# Draft for https://gitlab.com/fdroid/fdroiddata: metadata/uk.znik.ridenpsu.yml
+# Descriptions, screenshots and changelogs come from fastlane/ in this repository.
+Categories:
+  - Connectivity
+License: MIT
+AuthorName: petzah
+SourceCode: https://github.com/petzah/riden-android
+IssueTracker: https://github.com/petzah/riden-android/issues
+Changelog: https://github.com/petzah/riden-android/blob/HEAD/CHANGELOG.md
+
+AutoName: Riden PSU
+
+RepoType: git
+Repo: https://github.com/petzah/riden-android.git
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1
+    commit: v0.1.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1

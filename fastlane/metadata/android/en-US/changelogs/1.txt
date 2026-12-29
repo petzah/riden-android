@@ -1,0 +1,1 @@
+First version: finds the dongle on your network, live values, output and setpoints, presets, charts and settings.

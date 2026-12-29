@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A display with a voltage trace, and the two output terminals. -->
+    <path android:fillColor="#1B2027" android:strokeColor="#9AA3AF" android:strokeWidth="2.5"
+        android:pathData="M33,31H75A4,4 0 0 1 79,35V73A4,4 0 0 1 75,77H33A4,4 0 0 1 29,73V35A4,4 0 0 1 33,31Z" />
+    <path android:strokeColor="#60A5FA" android:strokeWidth="4" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M36,54H45L51,40H72" />
+    <path android:fillColor="#DC2626" android:pathData="M43,67m-5,0a5,5 0 1 0 10,0a5,5 0 1 0 -10,0" />
+    <path android:fillColor="#E6E9EE" android:pathData="M65,67m-5,0a5,5 0 1 0 10,0a5,5 0 1 0 -10,0" />
+</vector>
