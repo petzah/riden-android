@@ -31,10 +31,13 @@ async def main():
 
     async def connected(reader, writer):
         try:
+            # Only once the request is here: the simulated dongle hangs up when it has to wait for it.
+            first = await reader.read(65536)
             to_reader, to_writer = await asyncio.open_connection(host, int(port))
         except OSError:
             writer.close()
             return
+        to_writer.write(first)
         await asyncio.gather(copy(reader, to_writer), copy(to_reader, writer))
 
     servers = []

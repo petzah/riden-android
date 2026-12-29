@@ -8,6 +8,10 @@ for apk in app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/andro
   size=$(stat -c %s "$apk")
   docker exec -i riden-android-emulator /sdk/platform-tools/adb exec-in cmd package install -r -t -S "$size" <"$apk"
 done
+for i in $(seq 1 60); do # a phone that has just booted takes a while to register the tests
+  adb shell pm list instrumentation | grep -q uk.znik.ridenpsu && break
+  sleep 1
+done
 sleep 5 # Android stops an app that starts while its installation is still being announced
 adb shell am instrument -w ${1:+-e dongle "$1"} ${2:+-e password "$2"} ${3:+-e impostor "$3"} \
   uk.znik.ridenpsu.debug.test/androidx.test.runner.AndroidJUnitRunner | tee /dev/stderr | grep -q '^OK'
