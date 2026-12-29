@@ -118,7 +118,7 @@
     <string name="keep_output_on_recall">Keep output on at preset recall</string>
     <string name="sync_clock">Set the PSU’s clock</string>
     <string name="app_settings">App</string>
-    <string name="confirm_on">Ask before switching on</string>
+    <string name="confirm_on">Ask before switching output on</string>
     <string name="confirm_on_help">Also before recalling a preset while the output is on.</string>
     <string name="about_dongle">Dongle</string>
     <string name="model">Model</string>
