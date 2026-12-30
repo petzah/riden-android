@@ -1,7 +1,12 @@
-# Draft for https://gitlab.com/fdroid/fdroiddata: metadata/uk.znik.ridenpsu.yml
+# Draft for https://gitlab.com/fdroid/fdroiddata: metadata/uk.znik.ridenpsu.yml (without these comments)
 # Descriptions, screenshots and changelogs come from fastlane/ in this repository.
+#
+# Checked on 2026-12-30 with F-Droid's tools (fdroid lint, rewritemeta, checkupdates, scanner, build in their buildserver image):
+# their build is identical to ours. Binaries: F-Droid publishes our APK with our signature, if it fits their build. That
+# can't be added later. The APK of 0.1.0 doesn't fit (signed without --alignment-preserved): submit a later version, with
+# the full commit hash of its tag.
 Categories:
-  - Connectivity
+  - Remote Controller
 License: MIT
 AuthorName: petzah
 SourceCode: https://github.com/petzah/riden-android
@@ -12,14 +17,17 @@ AutoName: Riden PSU
 
 RepoType: git
 Repo: https://github.com/petzah/riden-android.git
+Binaries: https://github.com/petzah/riden-android/releases/download/v%v/riden-psu-%v.apk
 
 Builds:
   - versionName: 0.1.0
     versionCode: 1
-    commit: v0.1.0
+    commit: aae223cb3c8586a1445f381263f4e7218870419f
     subdir: app
     gradle:
       - yes
+
+AllowedAPKSigningKeys: fd42348bcb645a757aae7c9176fce15cd151c49959454413ea5f815075aca98d
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
