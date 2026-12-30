@@ -21,7 +21,7 @@ Controls a Riden RD60xx bench power supply over WiFi, through a dongle with the
 Download `riden-psu-<version>.apk` from the [releases](https://github.com/petzah/riden-android/releases) and open it on your phone.
 Android asks once whether your browser may install apps. It isn't on F-Droid yet.
 
-This is a first version. It was tested on an emulated Android 17 phone with a simulated power supply; not yet on other Android versions.
+This is a first version. It was tested on a real phone with a real dongle, and on an emulated Android 17 phone with a simulated power supply; not yet on a range of Android versions.
 
 The releases are signed with this certificate (`apksigner verify --print-certs`), SHA-256:
 `fd42348bcb645a757aae7c9176fce15cd151c49959454413ea5f815075aca98d`
